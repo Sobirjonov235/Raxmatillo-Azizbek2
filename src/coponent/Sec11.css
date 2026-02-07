@@ -1,0 +1,48 @@
+.sec11{
+    background-color: #142A31;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 16px;
+    color: white;
+    padding: 102px 306px 122px 282px;
+    width: 98%;
+    margin: 0 0 0 15px;
+    justify-content: center;
+
+}
+.sec11 span{
+    color: #FDB0AB;
+}
+.sec11 h1{
+    font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 64px;
+line-height: 70.4px;
+letter-spacing: 0%;
+text-align: center;
+}
+.sec11 p{
+    font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 24.36px;
+letter-spacing: 0%;
+text-align: center;
+}
+.btns2{
+    gap: 56px;
+    display: flex;
+    margin-top: 42px;
+}
+.btns2 button{
+    color: #142A31;
+    background-color: white;
+    padding: 8px 32px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+}

@@ -1,0 +1,35 @@
+.sec8{
+    display: flex;
+    align-items:center ;
+    justify-content: space-around;
+}
+.sec8_t span{
+    background: #142A31;
+    padding: 0 32px 0 28px  ;
+    color: white;
+    font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 24px;
+letter-spacing: 0%;
+text-transform: uppercase;
+}
+.sec8_t h1{
+    font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 40px;
+line-height: 48px;
+letter-spacing: 0%;
+color: #142A31;
+}
+.sec8_t p{
+    font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 24.36px;
+letter-spacing: 0%;
+color: #142A31;
+}

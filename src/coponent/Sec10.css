@@ -1,0 +1,30 @@
+.sec10{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+}
+.sec10 h1{
+    font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 40px;
+line-height: 48px;
+letter-spacing: 0%;
+text-align: center;
+}
+.q_w{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    width: 75%;
+}
+.q1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    border-bottom: 1px solid #EAECF0;
+}
